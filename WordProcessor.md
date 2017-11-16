@@ -12,9 +12,9 @@ This method also reads the characters to be trimmed from the text file 'trimChar
 trimmer.setRegexOfTrimmingChars( trimCharacterFileName );
 ````
 ## getTrimmedWord
-It takes a word as input & returns a trimmed, simplified word.
+It takes a word as argument & returns a trimmed, simplified word.
 ## getWSum
-This method takes input a simplified string & outputs the WSum value in integer.
+This method takes as argument a simplified string & outputs the WSum value of it in integer.
 ## getDedmValForWord
 This takes a word as argument & returns the DEDM value of the word in integer.
 ## printLetterList
