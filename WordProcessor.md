@@ -11,6 +11,8 @@ This method also reads the characters to be trimmed from the text file 'trimChar
 ````
 trimmer.setRegexOfTrimmingChars( trimCharacterFileName );
 ````
+## buildLetterSet
+It takes a fileName & the arrayList of LetterWithDEDM as argument. Reads the file & saves the value of characters & their DEDM value in the ArrayList of LetterWithDEDM.
 ## getTrimmedWord
 It takes a word as argument & returns a trimmed, simplified word.
 ## getWSum
