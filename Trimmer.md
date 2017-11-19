@@ -1,4 +1,3 @@
-# Trimmer
 This is a public abstract class. It has one String attribute named regexForCharsTobeTrimmed. This variable keeps the regular expression containing all the characters we want to trim from our words.
 ## setRegexOfTrimmingChars
 This is a public method which takes a String as input i.e. the name of the file. It reads trimming characters from the given file, construct a regular expression for them and set the attribute 'regexForCharsToBeTrimmed' to this derived regular expression.
